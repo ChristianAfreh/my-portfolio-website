@@ -5,7 +5,7 @@ const informationSummaryData = [
   {
     id: 1,
     title: "Experience",
-    description: "15 Y.",
+    description: "5+ Y.",
   },
   {
     id: 2,
@@ -28,15 +28,15 @@ const Introduction = () => {
       <div className="w-full flex flex-col justify-between max-lg:text-center">
         <div className="pt-13 me-31.5 w-full lg:w-auto transition-all duration-500">
           <p className="text-3xl xxs:text-4xl sm:max-xl:text-5xl xl:text-6xl font-semibold w-full">
-            Hello, I&apos;m
+            Hi, I&apos;m
             <span className="text-nowrap shrink-0 inline-block w-full">
-              Brooklyn Gilbert
+              Christian Afreh
             </span>
           </p>
           <p className="text-xs xxs:text-lg lg:text-[18px] my-6">
-            I&apos;m a Freelance <span className="bg-highlight">UI/UX Designer</span>{" "}
-            and <span className="bg-highlight"> Developer</span> based in
-            London, England. I strives to build immersive and beautiful web
+            I&apos;m a Freelance <span className="bg-highlight">Full Stack Web </span>{" "}
+            and <span className="bg-highlight"> Mobile App Developer</span> based in
+            Accra, Ghana. I strive to build immersive and beautiful web and mobile
             applications through carefully crafted code and user-centric design.
           </p>
           <p className="text-center lg:text-start">
@@ -57,11 +57,11 @@ const Introduction = () => {
         </div>
       </div>
       <div
-        className={`max-w-134 w-full h-full max-lg:mx-auto aspect-[536/636] relative`}
+        className={`max-w-134 w-[45rem] h-[35rem] max-lg:mx-auto aspect-[536/636] relative`}
       >
         <Image
-          className={`shadow-2xl shadow-gray-200 w-full h-full absolute bottom-0 object-cover bg-white rounded-3xl`}
-          src="/assets/images/person.png"
+          className={`shadow-2xl shadow-gray-200 w-[10rem] h-[10rem] absolute bottom-0 object-cover bg-white rounded-3xl`}
+          src="/assets/images/chris_photo.png"
           alt="person"
           fill
           sizes="(max-width: 768px) 100vw, 536px"

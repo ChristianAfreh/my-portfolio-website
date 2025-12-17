@@ -25,7 +25,7 @@ const WorkSteps = ({ data, style }: WorkStepsProps) => {
     >
       <div
         className={`w-11 h-11 sm:w-18 sm:h-18 ${
-          hover ? "bg-picto-primary" : "bg-[#EDD8FF80]"
+          hover ? "bg-picto-primary-dark" : "bg-picto-primary"
         } text-center center rounded-md`}
       >
         <svg
@@ -34,7 +34,7 @@ const WorkSteps = ({ data, style }: WorkStepsProps) => {
           xmlns="http://www.w3.org/2000/svg"
           className="max-sm:p-2 sm:w-8 sm:h-8"
         >
-          <path d={data?.svgPath} fill={`${hover ? "#FFFFFF" : "#A53DFF"}`} />
+          <path d={data?.svgPath} fill= "#FFFFFF" />
         </svg>
       </div>
       <div className="mt-3 xs:mt-4 sm:mt-8">

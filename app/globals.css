@@ -19,15 +19,16 @@
   --breakpoint-xxs: 21.25rem;
   --breakpoint-xs: 23.125rem;
   --breakpoint-xxl: 82.5rem;
-  --color-picto-primary: #9929fb;
-  --color-picto-primary-dark: #650fa0;
+     /* initial primary => #9929fb */
+  --color-picto-primary: var(--primary);  
+    /* #650fa0 */
+  --color-picto-primary-dark: var(--primary-dark);
   --color-soft-white: #f0f1f3;
   --color-soft-dark: #87909d;
   --color-highlight: #fef08a;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -68,13 +69,15 @@
 
 :root {
   --radius: 0.625rem;
+  --font-poppins: "Poppins",system-ui, sans-serif;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
+  --primary: oklch(74.824% 0.14979 69.72);
+  --primary-dark: oklch(51.176% 0.14979 69.72);
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
@@ -139,10 +142,10 @@
   * {
     @apply border-border outline-ring/50;
   }
-  body {
+  /* body {
     @apply bg-background text-foreground;
     font-family: "Work Sans", sans-serif;
-  }
+  } */
 }
 
 .btn-primary {
@@ -167,11 +170,11 @@
       #ffe2b0f5 1% 5px,
       transparent 15%
     ),
-    radial-gradient(circle at 95% -15%, #da4df166 5%, transparent 30%),
-    radial-gradient(circle at center right, #c4f5e9b2 2%, transparent 35%);
+    radial-gradient(circle at 95% -15%, #5a420a7c 5%, transparent 30%),
+    radial-gradient(circle at center right, #c5ab7eb2 2%, transparent 35%);
 }
 
 .blog-background {
-  background: radial-gradient(circle at -10% 0%, #da4df166 1%, transparent 25%),
-    radial-gradient(circle at 110% 30%, #c4f5e9b2 5%, transparent 25%);
+  background: radial-gradient(circle at -10% 0%, #5a420a7c 1%, transparent 25%),
+    radial-gradient(circle at 110% 30%, #c5ab7eb2 5%, transparent 25%);
 }

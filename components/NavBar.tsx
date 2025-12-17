@@ -42,7 +42,7 @@ const NavBar = () => {
         spy={true}
         offset={-140}
         activeStyle={{
-          backgroundColor: "#9929fb",
+          backgroundColor: "var(--color-picto-primary-dark)",
           color: "white",
         }}
         className={`hover:text-picto-primary px-5 py-3 mx-1 cursor-pointer`}
@@ -94,14 +94,14 @@ const NavBar = () => {
             className="flex items-center border-0 lg:max-xxl:ps-5 cursor-pointer"
           >
             <Image
-              src="/assets/logo.png"
+              src="/assets/images/crix-dev-no-bg-logo.png"
               width={56}
               height={56}
               className="h-8 sm:h-14 w-auto rounded-2xl"
               alt="logo"
             />
             <p className="text-2xl sm:text-[32px] my-auto ms-[12px] font-semibold">
-              Brooklyn
+              Crix.Dev
             </p>
           </Link>
         </div>
